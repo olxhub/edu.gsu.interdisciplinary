@@ -36,7 +36,7 @@ license: AGPL
   <Use ref="hs_sba_part3" when="@hs2_chat.value >= 352" />
 
   <!-- Everything the student has entered, all three parts, on one printable
-       page (hs_my_work.olx). The ends of Part 2's and Part 3's chats select it. -->
+       page (hs_my_work.olx). The end of Part 3's chat selects it. -->
   <Use ref="hs_my_work" />
 
   <!-- Same block the consent gate shows; same state. Here so a student can

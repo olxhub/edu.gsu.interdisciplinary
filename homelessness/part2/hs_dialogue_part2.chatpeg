@@ -1004,11 +1004,11 @@ Wrap-Up: End of Part 2 [id=hs2_wrapup]
 
 Lianne: Here is our finalized movie with the poem.
 
-  This concludes our work for Part 2. Everything you wrote is on the **My work** page in the course menu, where you can also save it as a PDF.
+  This concludes our work for Part 2. Tap **Continue** to go on to Part 3. Everything you wrote so far is on the **My work** page in the course menu.
 
 --- pause ---
 
-// In the course, open My work (hs_my_work.olx). Outside the course (the
+// In the course, open Part 3 (its gate is already open at this line). Outside the course (the
 // /part2 review route) there is no hs_course on the page and this only
 // records the selection.
-hs_course.selectedChild <- homelessness/hs_my_work
+hs_course.selectedChild <- homelessness/hs_sba_part3
