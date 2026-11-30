@@ -1,6 +1,6 @@
 <!--
 ---
-description: "My work: everything the student has entered in the Homelessness SBA, Part 1 and Part 2, in course order under the conversation's section headings, on one printable page (Print or save as PDF). Part 2 appears once the student has started it."
+description: "My work: everything the student has entered in the Homelessness SBA, Parts 1, 2 and 3, in course order under the conversation's section headings, on one printable page (Print or save as PDF). Parts 2 and 3 appear once the student has started them."
 category: homelessness
 index: 96
 lang: en-Latn-US
@@ -838,5 +838,10 @@ Your answers:
 ]]></Markdown>
 
 </Vertical>
+
+<!-- ===================== Part 3 =====================
+     Kept with Part 3 (part3/hs_my_work_part3.olx, block hs_mw_p3): shown
+     once the student has started Part 3, a placeholder before then. -->
+<Use ref="hs_mw_p3" />
 
 </Vertical>

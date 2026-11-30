@@ -1,0 +1,146 @@
+<!--
+---
+description: "My work, Part 3: everything the student has entered in Part 3 of the Homelessness SBA, for the course's My work page (../hs_my_work.olx shows it with <Use ref=\"hs_mw_p3\" />)."
+category: homelessness
+index: 97
+lang: en-Latn-US
+authors:
+  - Omer Ari
+  - Ben Pierce
+  - Lia Haddadian
+  - Piotr Mitros
+license: AGPL
+---
+-->
+
+<!--
+  Part 3's section of the My work page, kept with Part 3 so the shared page
+  needs a single line: <Use ref="hs_mw_p3" /> after the Part 2 section of
+  hs_my_work.olx. Same conventions as the rest of that page:
+    * isFilled(...) ? ... : "*Not answered yet.*"  (a quiet placeholder);
+    * typed text and highlights go through toMarkdownBullets, which
+      Markdown-escapes them; choice values ARE the option text.
+  Shown once the student has started Part 3 (its first question,
+  hs3_notice), so a printout made before then is not padded with
+  placeholders for a part not yet begun.
+-->
+
+<Vertical id="hs_mw_p3">
+
+<Markdown id="hs_mw_p3_not_started" when="countFilled([@hs3_notice.value]) === 0"><![CDATA[
+## Part 3: The Interpretive Panel
+
+*Your Part 3 work will appear here once you start it.*
+]]></Markdown>
+
+<Markdown id="hs_mw_p3_work" when="countFilled([@hs3_notice.value]) &gt; 0"><![CDATA[
+## Part 3: The Interpretive Panel
+
+### Studying an Exemplar: *Threads of Change*
+
+**What you noticed about the exhibit**
+
+{{isFilled(@hs3_notice.value) ? toMarkdownBullets([@hs3_notice.value]) : "*Not answered yet.*"}}
+
+**What the interpretive panel adds to the exhibit**
+
+{{isFilled(@hs3_adds.value) ? toMarkdownBullets(@hs3_adds.value) : "*Not answered yet.*"}}
+
+### What Visitors See
+
+**What you highlighted in the panel**
+
+{{isFilled(@hs3_see_hl.selectedSegments) ? toMarkdownBullets(@hs3_see_hl.selectedSegments) : "*Nothing highlighted yet.*"}}
+
+**Why you highlighted it**
+
+{{isFilled(@hs3_see_hl_why.value) ? toMarkdownBullets([@hs3_see_hl_why.value]) : "*Not answered yet.*"}}
+
+**The opening sentence you chose for *At the Shore***
+
+{{isFilled(@hs3_see_choice.value) ? toMarkdownBullets([@hs3_see_choice.value]) : "*Not answered yet.*"}}
+
+**Why you chose it**
+
+{{isFilled(@hs3_see_choice_why.value) ? toMarkdownBullets([@hs3_see_choice_why.value]) : "*Not answered yet.*"}}
+
+**The opening sentence you wrote**
+
+{{isFilled(@hs3_see_write.value) ? toMarkdownBullets([@hs3_see_write.value]) : "*Not answered yet.*"}}
+
+**Does it work?**
+
+{{isFilled(@hs3_see_check.value) ? toMarkdownBullets([@hs3_see_check.value]) : "*Not answered yet.*"}}
+
+**Your revised sentence**
+
+{{isFilled(@hs3_see_revised.value) ? toMarkdownBullets([@hs3_see_revised.value]) : "*No revision.*"}}
+
+### Relationships and Meanings
+
+**What you highlighted in the panel**
+
+{{isFilled(@hs3_rel_hl.selectedSegments) ? toMarkdownBullets(@hs3_rel_hl.selectedSegments) : "*Nothing highlighted yet.*"}}
+
+**Why you highlighted it**
+
+{{isFilled(@hs3_rel_hl_why.value) ? toMarkdownBullets([@hs3_rel_hl_why.value]) : "*Not answered yet.*"}}
+
+**The sentence you chose for *At the Shore***
+
+{{isFilled(@hs3_rel_choice.value) ? toMarkdownBullets([@hs3_rel_choice.value]) : "*Not answered yet.*"}}
+
+**Why you chose it**
+
+{{isFilled(@hs3_rel_choice_why.value) ? toMarkdownBullets([@hs3_rel_choice_why.value]) : "*Not answered yet.*"}}
+
+**The sentence you wrote**
+
+{{isFilled(@hs3_rel_write.value) ? toMarkdownBullets([@hs3_rel_write.value]) : "*Not answered yet.*"}}
+
+**Does it explain a relationship or meaning?**
+
+{{isFilled(@hs3_rel_check.value) ? toMarkdownBullets([@hs3_rel_check.value]) : "*Not answered yet.*"}}
+
+**Your revised sentence**
+
+{{isFilled(@hs3_rel_revised.value) ? toMarkdownBullets([@hs3_rel_revised.value]) : "*No revision.*"}}
+
+### Larger Understanding
+
+**What you highlighted in the panel**
+
+{{isFilled(@hs3_larger_hl.selectedSegments) ? toMarkdownBullets(@hs3_larger_hl.selectedSegments) : "*Nothing highlighted yet.*"}}
+
+**Why you highlighted it**
+
+{{isFilled(@hs3_larger_hl_why.value) ? toMarkdownBullets([@hs3_larger_hl_why.value]) : "*Not answered yet.*"}}
+
+**The sentence you chose for *At the Shore***
+
+{{isFilled(@hs3_larger_choice.value) ? toMarkdownBullets([@hs3_larger_choice.value]) : "*Not answered yet.*"}}
+
+**Why you chose it**
+
+{{isFilled(@hs3_larger_choice_why.value) ? toMarkdownBullets([@hs3_larger_choice_why.value]) : "*Not answered yet.*"}}
+
+**The sentence you wrote**
+
+{{isFilled(@hs3_larger_write.value) ? toMarkdownBullets([@hs3_larger_write.value]) : "*Not answered yet.*"}}
+
+**Does it communicate a larger understanding?**
+
+{{isFilled(@hs3_larger_check.value) ? toMarkdownBullets([@hs3_larger_check.value]) : "*Not answered yet.*"}}
+
+**Your revised sentence**
+
+{{isFilled(@hs3_larger_revised.value) ? toMarkdownBullets([@hs3_larger_revised.value]) : "*No revision.*"}}
+
+### Your Interpretive Panel for *At the Shore*
+
+{{isFilled(@hs3_panel.value) ? toMarkdownBullets([@hs3_panel.value]) : "*Not written yet.*"}}
+
+*Word count: {{isFilled(@hs3_panel.value) ? wordcount(@hs3_panel.value) : 0}}*
+]]></Markdown>
+
+</Vertical>
