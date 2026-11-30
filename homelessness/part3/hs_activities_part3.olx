@@ -1,0 +1,725 @@
+<!--
+---
+description: "Activity bank for the Homelessness SBA, Part 3 (Comm360 internship): every screen the conversation parks in the right-hand pane (the Threads of Change exhibit and its interpretive panel, the highlighting passages, At the Shore's film and poem, the planning organizer, checklist, rubric and the panel-writing screen) and every question it embeds in the chat."
+category: homelessness
+index: 93
+lang: en-Latn-US
+authors:
+  - Omer Ari
+  - Ben Pierce
+  - Lia Haddadian
+  - Piotr Mitros
+license: AGPL
+---
+-->
+
+<!--
+  Homelessness SBA, Part 3: activity bank. Written by hand from the storyboard
+  (slides 312-349), following Parts 1 and 2's conventions:
+
+    * Screens (hs3_*_screen and the reading/exhibit screens) open in the
+      right-hand pane through target embeds; questions (hs3_*_q) are embedded
+      in the chat itself, next to the conversation they belong to.
+    * Readbacks are Markdown {{...}} templates over the student's own answers.
+      Highlighted text is toMarkdownBullets(@<input>.selectedSegments), one
+      bullet per highlighted sentence; typed text goes through
+      toMarkdownBullets([...]) too, which Markdown-escapes it. Choice option
+      values ARE the option text, so a readback can print them.
+    * The three highlighting passages (readings/threads_*.textSelectionpeg)
+      are the same panel text, split into sentences with §. Each marks the
+      deck's own highlights as its [key] (S320, S327, S334); keys stay hidden
+      unless a grader reveals them.
+    * Each sentence the student writes is checked with a Yes / Not yet
+      choice; "Not yet" opens a box for the revised sentence. Later readbacks
+      use the revised sentence when there is one, else the original.
+    * Unlike Parts 1 and 2, Part 3's written answers stay editable after the
+      student continues past their gate: the instructor wants students able
+      to go back and revise them (so the chat has no `.readonly <- true`
+      lines).
+    * The end-of-SBA survey (hs3_survey) adapts the team's "Interface and
+      Content Survey" template: "SBA" kept as the course's term, "Broad
+      Model" = the interdisciplinary research process, and the scenario-
+      specific components are this SBA's main activities across Parts 1-3.
+      Rating items are required by the chat's gate; the three open questions
+      are optional.
+
+  Storyboard adaptations (see the PR notes):
+    * The deck's Threads of Change image carries its own, different panel
+      text; images/threads_of_change.jpg is the exhibit half only, so the
+      panel students read and highlight is the one in the script.
+    * Slide 348 says "We've already started your panel". lo-blocks cannot
+      pre-fill a text box with a student's earlier answers, so the starting
+      sentences (the team's three and the student's own three) are shown
+      directly above the writing box.
+    * The ideal panel response (slide 350) is kept below as a hidden
+      reference for graders; students never see it.
+-->
+
+<Vertical id="hs_activities_part3" title="Homelessness SBA Part 3 — Activities" launchable="true">
+
+<!-- ===================== Welcome (slide 312) ===================== -->
+
+<Vertical id="hs3_welcome" title="Welcome to Part 3">
+<Markdown><![CDATA[
+## Interdisciplinary Reasoning
+### Part 3: The Interpretive Panel
+]]></Markdown>
+<Image id="hs3_welcome_img" src="images/nonprofit_sign.jpg" alt="A road sign reading Nonprofit" />
+</Vertical>
+
+<!-- ===================== Threads of Change (slides 315-319) ===================== -->
+
+<Vertical id="hs3_threads_screen" title="Threads of Change">
+<Markdown><![CDATA[
+## *Threads of Change*
+
+*Gallery 3, from the special exhibition **Interwoven: Community, Society, and Nature***
+]]></Markdown>
+<Image id="hs3_threads_img" src="images/threads_of_change.jpg" alt="Threads of Change: a large woven textile in blues, ochres and rusts. Some bands are tightly woven; in the middle, threads fray, loosen and break, leaving gaps." popout="fullscreen" />
+</Vertical>
+
+<Vertical id="hs3_notice_q">
+<Markdown><![CDATA[
+**Write down 2–3 things you notice about the exhibit itself.**
+]]></Markdown>
+<TextArea id="hs3_notice" rows="4" placeholder="I notice…" />
+</Vertical>
+
+<Vertical id="hs3_threads_panel" title="Threads of Change: interpretive panel">
+<Image id="hs3_threads_panel_img" src="images/threads_of_change.jpg" alt="Threads of Change (thumbnail; expand to view the whole textile)" width="220" popout="fullscreen" />
+<Markdown id="hs3_threads_panel_md" src="readings/threads_panel.md" />
+</Vertical>
+
+<Vertical id="hs3_adds_q">
+<CheckboxInput id="hs3_adds">
+<Markdown><![CDATA[
+**What does the interpretive panel add to the exhibit? Select all that apply.**
+]]></Markdown>
+  <Distractor value="Explains every individual detail in the weaving.">Explains every individual detail in the weaving.</Distractor>
+  <Key value="Explains what the exhibit's elements may represent.">Explains what the exhibit's elements may represent.</Key>
+  <Key value="Shows relationships among different parts of the exhibit.">Shows relationships among different parts of the exhibit.</Key>
+  <Key value="Helps communicate a larger idea or understanding.">Helps communicate a larger idea or understanding.</Key>
+  <Distractor value="Mainly provides factual background about how textiles are made.">Mainly provides factual background about how textiles are made.</Distractor>
+</CheckboxInput>
+</Vertical>
+
+<!-- ===================== What visitors see (slides 320-326) ===================== -->
+
+<Vertical id="hs3_see_hl_screen" title="What visitors see">
+<Image id="hs3_see_hl_img" src="images/threads_of_change.jpg" alt="Threads of Change (thumbnail; expand to view the whole textile)" width="220" popout="fullscreen" />
+<TextSelectionInput id="hs3_see_hl" src="readings/threads_see.textSelectionpeg" separatorRegexp="§" separatorHidden="true" />
+</Vertical>
+
+<Vertical id="hs3_see_hl_why_q">
+<Markdown><![CDATA[
+**Your highlights:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets(@hs3_see_hl.selectedSegments)}}</Markdown>
+<Markdown><![CDATA[
+Why did you highlight these sections from the panel? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_see_hl_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_see_team" title="Ty's highlights">
+<Markdown id="hs3_see_team_md" src="readings/threads_see_team.md" />
+</Vertical>
+
+<Vertical id="hs3_see_choice_q">
+<ChoiceInput id="hs3_see_choice">
+<Markdown><![CDATA[
+**Which sentence would work best for the opening of our panel?**
+]]></Markdown>
+  <Key value="Some ships rest safely behind sturdy harbor walls, while another ship remains exposed near the shoreline.">Some ships rest safely behind sturdy harbor walls, while another ship remains exposed near the shoreline.</Key>
+  <Distractor value="The exposed ship represents families who lack the protections and opportunities available to others.">The exposed ship represents families who lack the protections and opportunities available to others.</Distractor>
+  <Distractor value="Housing insecurity develops when people face multiple economic, social, and personal pressures.">Housing insecurity develops when people face multiple economic, social, and personal pressures.</Distractor>
+</ChoiceInput>
+</Vertical>
+
+<Vertical id="hs3_see_choice_why_q">
+<Markdown><![CDATA[
+**You chose:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_see_choice.value])}}</Markdown>
+<Markdown><![CDATA[
+Why did you choose this sentence for the opening? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_see_choice_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_see_write_q">
+<Markdown><![CDATA[
+**Write another sentence that could be used in the opening of *At the Shore*'s interpretive panel.**
+]]></Markdown>
+<TextArea id="hs3_see_write" rows="3" placeholder="Type your sentence here…" />
+</Vertical>
+
+<Vertical id="hs3_see_check_q">
+<Markdown><![CDATA[
+**You wrote this sentence for the opening:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_see_write.value])}}</Markdown>
+<ChoiceInput id="hs3_see_check">
+<Markdown><![CDATA[
+**Does it work?**
+]]></Markdown>
+  <Distractor value="Yes. It describes what visitors can see without interpreting it. I will keep this sentence.">Yes. It describes what visitors can see without interpreting it. I will keep this sentence.</Distractor>
+  <Distractor value="Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:">Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:</Distractor>
+</ChoiceInput>
+<TextArea id="hs3_see_revised" rows="3" placeholder="Type your revised sentence here…" when="@hs3_see_check.value === 'Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:'" />
+</Vertical>
+
+<!-- ===================== Relationships and meanings (slides 327-333) ===================== -->
+
+<Vertical id="hs3_rel_hl_screen" title="Relationships and meanings">
+<Image id="hs3_rel_hl_img" src="images/threads_of_change.jpg" alt="Threads of Change (thumbnail; expand to view the whole textile)" width="220" popout="fullscreen" />
+<TextSelectionInput id="hs3_rel_hl" src="readings/threads_rel.textSelectionpeg" separatorRegexp="§" separatorHidden="true" />
+</Vertical>
+
+<Vertical id="hs3_rel_hl_why_q">
+<Markdown><![CDATA[
+**Your highlights:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets(@hs3_rel_hl.selectedSegments)}}</Markdown>
+<Markdown><![CDATA[
+Why did you select this passage? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_rel_hl_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_rel_team" title="Peggy's highlights">
+<Markdown id="hs3_rel_team_md" src="readings/threads_rel_team.md" />
+</Vertical>
+
+<Vertical id="hs3_rel_choice_q">
+<ChoiceInput id="hs3_rel_choice">
+<Markdown><![CDATA[
+**Which sentence would work best?**
+]]></Markdown>
+  <Distractor value="As the storm grows stronger, the ship’s ropes begin to fray and water gradually enters the hull.">As the storm grows stronger, the ship’s ropes begin to fray and water gradually enters the hull.</Distractor>
+  <Key value="The storms and weakening ship show how social, economic, environmental, and personal pressures can interact and accumulate over time, increasing the risk of housing insecurity.">The storms and weakening ship show how social, economic, environmental, and personal pressures can interact and accumulate over time, increasing the risk of housing insecurity.</Key>
+  <Distractor value="Housing insecurity is a complex problem that can be better understood when we consider the many systems and experiences that shape people’s lives.">Housing insecurity is a complex problem that can be better understood when we consider the many systems and experiences that shape people’s lives.</Distractor>
+</ChoiceInput>
+</Vertical>
+
+<Vertical id="hs3_rel_choice_why_q">
+<Markdown><![CDATA[
+**You chose:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_rel_choice.value])}}</Markdown>
+<Markdown><![CDATA[
+Why did you choose this sentence? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_rel_choice_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_rel_write_q">
+<Markdown><![CDATA[
+**Write one sentence for this part of the *At the Shore* panel that explains the meaning of two or more elements of the exhibit and the relationship they communicate about housing insecurity.**
+]]></Markdown>
+<TextArea id="hs3_rel_write" rows="3" placeholder="Type your sentence here…" />
+</Vertical>
+
+<Vertical id="hs3_rel_check_q">
+<Markdown><![CDATA[
+**You wrote this sentence for the second part of the panel:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_rel_write.value])}}</Markdown>
+<ChoiceInput id="hs3_rel_check">
+<Markdown><![CDATA[
+**Does your sentence explain what elements of the exhibit mean and how the ideas they represent are related?**
+]]></Markdown>
+  <Distractor value="Yes. It explains a relationship or meaning communicated by the exhibit.">Yes. It explains a relationship or meaning communicated by the exhibit.</Distractor>
+  <Distractor value="Not yet. I need to revise it so the relationship or meaning is clearer.">Not yet. I need to revise it so the relationship or meaning is clearer.</Distractor>
+</ChoiceInput>
+<TextArea id="hs3_rel_revised" rows="3" placeholder="Type your revised sentence here…" when="@hs3_rel_check.value === 'Not yet. I need to revise it so the relationship or meaning is clearer.'" />
+</Vertical>
+
+<!-- ===================== Larger understanding (slides 334-341) ===================== -->
+
+<Vertical id="hs3_larger_hl_screen" title="Larger understanding">
+<Image id="hs3_larger_hl_img" src="images/threads_of_change.jpg" alt="Threads of Change (thumbnail; expand to view the whole textile)" width="220" popout="fullscreen" />
+<TextSelectionInput id="hs3_larger_hl" src="readings/threads_larger.textSelectionpeg" separatorRegexp="§" separatorHidden="true" />
+</Vertical>
+
+<Vertical id="hs3_larger_hl_why_q">
+<Markdown><![CDATA[
+**Your highlights:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets(@hs3_larger_hl.selectedSegments)}}</Markdown>
+<Markdown><![CDATA[
+Why did you highlight these sections? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_larger_hl_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_larger_team" title="Lacy's highlights">
+<Markdown id="hs3_larger_team_md" src="readings/threads_larger_team.md" />
+</Vertical>
+
+<Vertical id="hs3_larger_choice_q">
+<ChoiceInput id="hs3_larger_choice">
+<Markdown><![CDATA[
+**Which sentence would work best in the final part of our interpretive panel?**
+]]></Markdown>
+  <Distractor value="The harbor represents supports and opportunities that can help individuals and families maintain housing stability.">The harbor represents supports and opportunities that can help individuals and families maintain housing stability.</Distractor>
+  <Distractor value="Economic conditions, public supports, structural inequalities, environmental risks, and personal challenges can interact and influence housing stability.">Economic conditions, public supports, structural inequalities, environmental risks, and personal challenges can interact and influence housing stability.</Distractor>
+  <Key value="Housing insecurity is not simply the result of one cause or individual circumstance; it develops through interconnected systems, conditions, and experiences that can increase vulnerability or strengthen stability over time.">Housing insecurity is not simply the result of one cause or individual circumstance; it develops through interconnected systems, conditions, and experiences that can increase vulnerability or strengthen stability over time.</Key>
+</ChoiceInput>
+</Vertical>
+
+<Vertical id="hs3_larger_choice_why_q">
+<Markdown><![CDATA[
+**You chose:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_larger_choice.value])}}</Markdown>
+<Markdown><![CDATA[
+Why did you choose this sentence? Explain your reasoning.
+]]></Markdown>
+<TextArea id="hs3_larger_choice_why" rows="4" placeholder="Type your answer here…" />
+</Vertical>
+
+<Vertical id="hs3_larger_write_q">
+<Markdown><![CDATA[
+**Write one sentence that could appear in the final part of the *At the Shore* panel.** It should communicate a larger understanding or takeaway about housing insecurity that visitors can carry with them after leaving the exhibit.
+]]></Markdown>
+<TextArea id="hs3_larger_write" rows="3" placeholder="Type your sentence here…" />
+</Vertical>
+
+<Vertical id="hs3_larger_check_q">
+<Markdown><![CDATA[
+**You wrote this sentence for the final part of the panel:**
+]]></Markdown>
+<Markdown>{{toMarkdownBullets([@hs3_larger_write.value])}}</Markdown>
+<ChoiceInput id="hs3_larger_check">
+<Markdown><![CDATA[
+**Does your sentence step back from individual symbols and communicate a larger understanding of housing insecurity?**
+]]></Markdown>
+  <Distractor value="Yes. It communicates a larger understanding visitors can take away from the exhibit.">Yes. It communicates a larger understanding visitors can take away from the exhibit.</Distractor>
+  <Distractor value="Not yet. I need to revise it so the larger takeaway is clearer.">Not yet. I need to revise it so the larger takeaway is clearer.</Distractor>
+</ChoiceInput>
+<TextArea id="hs3_larger_revised" rows="3" placeholder="Type your revised sentence here…" when="@hs3_larger_check.value === 'Not yet. I need to revise it so the larger takeaway is clearer.'" />
+</Vertical>
+
+<!-- Slide 341: the three sentences so far (the revised one where there is one). -->
+<Markdown id="hs3_sentences"><![CDATA[
+**What visitors see**
+
+{{toMarkdownBullets([@hs3_see_check.value === 'Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:' ? @hs3_see_revised.value : @hs3_see_write.value])}}
+
+**Relationships and meanings**
+
+{{toMarkdownBullets([@hs3_rel_check.value === 'Not yet. I need to revise it so the relationship or meaning is clearer.' ? @hs3_rel_revised.value : @hs3_rel_write.value])}}
+
+**Larger understanding**
+
+{{toMarkdownBullets([@hs3_larger_check.value === 'Not yet. I need to revise it so the larger takeaway is clearer.' ? @hs3_larger_revised.value : @hs3_larger_write.value])}}
+]]></Markdown>
+
+<!-- ===================== At the Shore: the exhibit ===================== -->
+
+<Vertical id="hs3_exhibit" title="At the Shore: film and poem">
+<Markdown><![CDATA[
+## *At the Shore*
+
+Our film and poem.
+]]></Markdown>
+<Image id="hs3_exhibit_film" src="images/film_revised.jpg" alt="Stills from the film At the Shore" popout="fullscreen" />
+<Markdown id="hs3_poem_md"><![CDATA[
+Some ships rest behind stronger walls,\
+where help arrives before the storm.
+
+As waters rise and shorelines break,\
+the need for shelter grows.
+
+Long seasons of wind and uncertainty\
+wear more than wood and steel.
+
+When strength begins to falter,\
+support can steady what remains.
+
+No single wave breaks the vessel.\
+The damage gathers slowly,\
+storm by storm,\
+season by season.
+]]></Markdown>
+</Vertical>
+
+<!-- ===================== Writing the panel (slides 342-348) ===================== -->
+
+<Vertical id="hs3_organizer" title="Planning organizer">
+<Markdown id="hs3_organizer_md" popout="fullscreen"><![CDATA[
+### Planning organizer
+
+| Feature or Relationship in the Exhibit | Relationship or Idea It Helps Visitors Understand |
+|---|---|
+| **Sheltered and exposed ships** | People and families do not all begin with the same protections, opportunities, or conditions. |
+| **Weathered ship** | Individuals and families navigating housing insecurity. |
+| **Harbor protections** | Support, opportunity, community resources, and public assistance can interrupt pathways toward housing insecurity and strengthen resilience. |
+| **Storms** | Social, economic, environmental, and personal pressures interact to shape housing insecurity. |
+| **Frayed ropes** | Stability can gradually weaken as pressures accumulate over time. |
+| **Darkening and flooded interior** | Mental health and personal challenges both influence—and are influenced by—external supports, economic conditions, and life circumstances. |
+| **Gradual damage to the ship** | Housing insecurity often develops over time through the accumulation of interacting pressures. |
+]]></Markdown>
+</Vertical>
+
+<Vertical id="hs3_review" title="Our exhibit: map, film and poem">
+<Markdown><![CDATA[
+## Our exhibit
+
+**The concept map** helped us identify relationships among the study findings.
+]]></Markdown>
+<Image id="hs3_review_map" src="images/map14_final.png" alt="Our completed concept map linking the six disciplinary studies" popout="fullscreen" />
+<Markdown><![CDATA[
+**The film and the poem** communicated those relationships.
+]]></Markdown>
+<Image id="hs3_review_film" src="images/film_revised.jpg" alt="Stills from the film At the Shore" popout="fullscreen" />
+<Use ref="hs3_poem_md" />
+</Vertical>
+
+<Vertical id="hs3_checklist" title="Checklist">
+<Markdown id="hs3_checklist_md"><![CDATA[
+### My Interpretive Panel…
+
+**Organization**
+
+- ☐ Has a clear and logical organization that guides visitors through the exhibit.
+- ☐ Begins by helping visitors notice and understand the important features of the exhibit.
+- ☐ Moves from what visitors see to the **relationships and meanings** communicated through the exhibit’s symbolism.
+- ☐ Develops the **larger understanding of housing insecurity** that visitors should take away from the exhibit.
+
+**Interdisciplinary Integration**
+
+- ☐ Explains how **multiple factors and pressures interact** to shape housing insecurity.
+- ☐ Draws on insights from **several disciplinary studies** rather than summarizing one study at a time.
+- ☐ Connects disciplinary insights to develop a **larger, integrated understanding** of housing insecurity.
+- ☐ Uses the exhibit’s symbolism to help communicate those interdisciplinary connections.
+
+**Visitor Understanding**
+
+- ☐ Helps visitors understand **what the exhibit represents and why it matters**.
+- ☐ Leaves visitors with a **deeper understanding of housing insecurity** than they could gain from any single disciplinary perspective.
+
+**Writing**
+
+- ☐ Communicates ideas clearly and coherently for an exhibit audience.
+- ☐ Is approximately **250–300 words**.
+]]></Markdown>
+</Vertical>
+
+<Vertical id="hs3_rubric" title="Selection rubric">
+<Markdown id="hs3_rubric_md" popout="fullscreen"><![CDATA[
+### *At the Shore* Interpretive Panel Selection Rubric
+
+| Criteria | Strong | Developing | Needs More Work |
+|---|---|---|---|
+| **Organization & Structure** (3 pts) | **3**: Clearly moves from **what visitors see → relationships and meanings → larger understanding**. | **2**: Includes all three parts, but one part or the connections between them could be clearer. | **0–1**: One or more parts are missing or difficult to follow. |
+| **Interdisciplinary Integration** (3 pts) | **3**: Brings together insights from several disciplines to explain how multiple factors interact to shape housing insecurity. Goes beyond summarizing studies separately. | **2**: Uses several disciplinary insights and makes some connections, but integration could be stronger. | **0–1**: Mostly lists or summarizes studies separately, with few connections among them. |
+| **Visitor Understanding** (2 pts) | **2**: Clearly explains what the exhibit represents and leaves visitors with a deeper understanding of housing insecurity. | **1**: Explains some of the exhibit's meaning, but the larger message could be clearer. | **0**: Mostly describes the exhibit without explaining its larger meaning. |
+| **Writing & Communication** (2 pts) | **2**: Clear, coherent, appropriate for an exhibit audience, and approximately **250–300 words**. | **1**: Generally understandable but has some issues with clarity, organization, audience, or length. | **0**: Writing is incomplete or difficult to understand. |
+]]></Markdown>
+</Vertical>
+
+<Vertical id="hs3_write_screen" title="Write the panel">
+<Markdown><![CDATA[
+## The *At the Shore* Interpretive Panel
+
+Write a **250–300 word** interpretive panel that follows the progression we identified:
+
+**What visitors see → Relationships and meanings → Larger understanding**
+
+**Your starting sentences.** Some are sentences the team selected, and some are sentences you wrote. Use them as starting points: you may keep, revise, expand, or reorganize them as you develop your complete panel.
+
+#### What visitors see
+
+{{toMarkdownBullets(["Some ships rest safely behind sturdy harbor walls, while another ship remains exposed near the shoreline.", (@hs3_see_check.value === 'Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:' ? @hs3_see_revised.value : @hs3_see_write.value)])}}
+
+#### Relationships and meanings
+
+{{toMarkdownBullets(["The storms and weakening ship show how social, economic, environmental, and personal pressures can interact and accumulate over time, increasing the risk of housing insecurity.", (@hs3_rel_check.value === 'Not yet. I need to revise it so the relationship or meaning is clearer.' ? @hs3_rel_revised.value : @hs3_rel_write.value)])}}
+
+#### Larger understanding
+
+{{toMarkdownBullets(["Housing insecurity is not simply the result of one cause or individual circumstance; it develops through interconnected systems, conditions, and experiences that can increase vulnerability or strengthen stability over time.", (@hs3_larger_check.value === 'Not yet. I need to revise it so the larger takeaway is clearer.' ? @hs3_larger_revised.value : @hs3_larger_write.value)])}}
+
+#### Your panel
+]]></Markdown>
+<TextArea id="hs3_panel" rows="16" placeholder="Write your interpretive panel for At the Shore here…" />
+<Markdown id="hs3_panel_count">**Word count:** {{isFilled(@hs3_panel.value) ? wordcount(@hs3_panel.value) : 0}} (aim for about 250–300)</Markdown>
+<Markdown><![CDATA[
+**Resources.** Open any of these while you write.
+]]></Markdown>
+<Collapsible id="hs3_write_res_organizer" title="Planning organizer">
+<Use ref="hs3_organizer_md" />
+</Collapsible>
+<Collapsible id="hs3_write_res_exhibit" title="Our exhibit: concept map, film and poem">
+<Image id="hs3_write_res_map" src="images/map14_final.png" alt="Our completed concept map linking the six disciplinary studies" popout="fullscreen" />
+<Image id="hs3_write_res_film" src="images/film_revised.jpg" alt="Stills from the film At the Shore" popout="fullscreen" />
+<Use ref="hs3_poem_md" />
+</Collapsible>
+<Collapsible id="hs3_write_res_checklist" title="Checklist">
+<Use ref="hs3_checklist_md" />
+</Collapsible>
+<Collapsible id="hs3_write_res_rubric" title="Selection rubric">
+<Use ref="hs3_rubric_md" />
+</Collapsible>
+<Collapsible id="hs3_write_res_threads" title="Exemplar: the Threads of Change panel">
+<Use ref="hs3_threads_panel_md" />
+</Collapsible>
+</Vertical>
+
+<!-- ===================== End-of-SBA survey ===================== -->
+<!-- Adapted from the team's "Interface and Content Survey Questions"
+     template. Option values ARE the option text ("1 = Strongly Disagree"),
+     so the stored answer carries both the number and its label. -->
+
+<Vertical id="hs3_survey" title="End-of-SBA survey">
+<Markdown><![CDATA[
+## Interface and Content Survey
+
+The following questions will ask you about the Scenario-based Activity (SBA) interface and the content of the SBA. The SBA interface is the system in which you completed the SBA assignment for this course. When considering interface questions, please consider the usability of the system, such as moving from screen to screen, interacting with the text boxes, and reading or accessing the content. When considering content questions, please consider how you feel regarding the content of the SBA and how it relates to this course and your understanding.
+
+**Please indicate how much you agree or disagree with each statement.**
+
+1 = Strongly Disagree | 2 = Disagree | 3 = Neutral | 4 = Agree | 5 = Strongly Agree
+
+### SBA Interface Usability
+]]></Markdown>
+
+<ChoiceInput id="hs3_survey_u1">
+<Markdown><![CDATA[
+**1. I thought the SBA system was easy to use.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_u2">
+<Markdown><![CDATA[
+**2. I think that I would need the support of a technical person to use the SBA interface.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_u3">
+<Markdown><![CDATA[
+**3. I think the different parts of the SBA interface worked well together.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_u4">
+<Markdown><![CDATA[
+**4. I think most people would learn to use the SBA interface very quickly.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_u5">
+<Markdown><![CDATA[
+**5. I found the SBA interface very cumbersome to use.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_u6">
+<Markdown><![CDATA[
+**6. I felt very confident using the SBA interface.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<Markdown><![CDATA[
+### SBA Content and Learning Experience
+]]></Markdown>
+
+<ChoiceInput id="hs3_survey_c1">
+<Markdown><![CDATA[
+**7. I felt confident in my understanding of the SBA content.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_c2">
+<Markdown><![CDATA[
+**8. I found the content to be consistent with what we were learning in the course.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_c3">
+<Markdown><![CDATA[
+**9. I think that I would like more SBAs to be used in other courses.**
+]]></Markdown>
+  <Distractor value="1 = Strongly Disagree">1 = Strongly Disagree</Distractor>
+  <Distractor value="2 = Disagree">2 = Disagree</Distractor>
+  <Distractor value="3 = Neutral">3 = Neutral</Distractor>
+  <Distractor value="4 = Agree">4 = Agree</Distractor>
+  <Distractor value="5 = Strongly Agree">5 = Strongly Agree</Distractor>
+</ChoiceInput>
+
+<Markdown><![CDATA[
+**Judge how well the following parts of the SBA helped you to learn about the interdisciplinary research process:**
+
+1 = Not at All | 2 = A Little | 3 = Moderately | 4 = Quite a Bit | 5 = A Great Deal
+
+### SBA Components
+]]></Markdown>
+
+<ChoiceInput id="hs3_survey_p1">
+<Markdown><![CDATA[
+**10. Conversations between characters**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p2">
+<Markdown><![CDATA[
+**11. The characters demonstrating how to complete the activities**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p3">
+<Markdown><![CDATA[
+**12. Use of a real-life problem**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p4">
+<Markdown><![CDATA[
+**13. Highlighting text in the study summaries and the exhibit panel**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p5">
+<Markdown><![CDATA[
+**14. The Disciplinary Perspective Comparison Table**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p6">
+<Markdown><![CDATA[
+**15. Building the concept map**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p7">
+<Markdown><![CDATA[
+**16. Creating the film and poem for our exhibit**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<ChoiceInput id="hs3_survey_p8">
+<Markdown><![CDATA[
+**17. Writing the interpretive panel**
+]]></Markdown>
+  <Distractor value="1 = Not at All">1 = Not at All</Distractor>
+  <Distractor value="2 = A Little">2 = A Little</Distractor>
+  <Distractor value="3 = Moderately">3 = Moderately</Distractor>
+  <Distractor value="4 = Quite a Bit">4 = Quite a Bit</Distractor>
+  <Distractor value="5 = A Great Deal">5 = A Great Deal</Distractor>
+</ChoiceInput>
+
+<Markdown><![CDATA[
+### Further Questions
+
+*These last three questions are optional, but your answers are very helpful.*
+
+**18. Above, you made judgments about features of the SBA. With these features in mind, reflect on your experience with the SBA and how it compares to other activities you've done in this and other courses: How did your understanding of the interdisciplinary research process change as a result of the SBA, if at all? Please explain.**
+]]></Markdown>
+<TextArea id="hs3_survey_q1" rows="4" placeholder="Type your answer here…" />
+<Markdown><![CDATA[
+**19. What did you like most about the SBA experience?**
+]]></Markdown>
+<TextArea id="hs3_survey_q2" rows="3" placeholder="Type your answer here…" />
+<Markdown><![CDATA[
+**20. What is one aspect of the SBA experience that you think could be improved?**
+]]></Markdown>
+<TextArea id="hs3_survey_q3" rows="3" placeholder="Type your answer here…" />
+
+<Markdown id="hs3_survey_progress" when="countFilled([@hs3_survey_u1.value, @hs3_survey_u2.value, @hs3_survey_u3.value, @hs3_survey_u4.value, @hs3_survey_u5.value, @hs3_survey_u6.value, @hs3_survey_c1.value, @hs3_survey_c2.value, @hs3_survey_c3.value, @hs3_survey_p1.value, @hs3_survey_p2.value, @hs3_survey_p3.value, @hs3_survey_p4.value, @hs3_survey_p5.value, @hs3_survey_p6.value, @hs3_survey_p7.value, @hs3_survey_p8.value]) &lt; 17">*You have answered {{countFilled([@hs3_survey_u1.value, @hs3_survey_u2.value, @hs3_survey_u3.value, @hs3_survey_u4.value, @hs3_survey_u5.value, @hs3_survey_u6.value, @hs3_survey_c1.value, @hs3_survey_c2.value, @hs3_survey_c3.value, @hs3_survey_p1.value, @hs3_survey_p2.value, @hs3_survey_p3.value, @hs3_survey_p4.value, @hs3_survey_p5.value, @hs3_survey_p6.value, @hs3_survey_p7.value, @hs3_survey_p8.value])}} of the 17 rating questions (1–17). Please answer all of them to continue.*</Markdown>
+<Markdown id="hs3_survey_done" when="countFilled([@hs3_survey_u1.value, @hs3_survey_u2.value, @hs3_survey_u3.value, @hs3_survey_u4.value, @hs3_survey_u5.value, @hs3_survey_u6.value, @hs3_survey_c1.value, @hs3_survey_c2.value, @hs3_survey_c3.value, @hs3_survey_p1.value, @hs3_survey_p2.value, @hs3_survey_p3.value, @hs3_survey_p4.value, @hs3_survey_p5.value, @hs3_survey_p6.value, @hs3_survey_p7.value, @hs3_survey_p8.value]) === 17">*✓ Thank you! You have answered all 17 rating questions. Go back to the conversation on the left and click Continue.*</Markdown>
+</Vertical>
+
+<!-- Slide 350: the storyboard's ideal panel, a reference for graders. Hidden
+     children are never shown to students. -->
+<Hidden id="hs3_graders_only">
+<Markdown id="hs3_panel_ideal"><![CDATA[
+### Ideal interpretive panel response (for graders)
+
+**At the Shore**
+
+The display before you tells the story of housing insecurity through symbols rather than literal events. At the beginning of the film, some ships rest safely behind sturdy harbor walls while another remains exposed near the shoreline. This contrast reminds us that individuals and families do not all begin with the same protections, opportunities, or conditions. The weathered ship represents those navigating uncertainty. The harbor symbolizes the supports, resources, and opportunities that can provide safety and stability, while storms, rising water, damaged ropes, and the gradually flooding hull represent the social, economic, environmental, and personal pressures that can threaten housing security. As the ship slowly takes on water, the exhibit invites visitors to recognize that housing insecurity often develops gradually rather than as the result of a single event.
+
+The exhibit suggests that housing insecurity is shaped not only by the accumulation of many pressures but also by unequal access to protection and opportunity. Economic conditions, public support programs, structural inequalities, environmental events, and personal challenges interact in ways that can either increase vulnerability or strengthen resilience. The contrast between sheltered and exposed ships reminds us that people do not all encounter life's challenges under the same conditions. Likewise, the harbor represents more than a safe destination; it symbolizes the supports and opportunities that can help individuals and families remain secure or regain stability. Throughout the exhibit, no single image tells the complete story. Instead, the ship, harbor, storms, and changing condition of the vessel work together to communicate how multiple forces interact over time to shape housing insecurity.
+
+As you leave this exhibit, consider how often complex social problems are explained as though they have a single cause or a simple solution. Housing insecurity reminds us that people's lives are shaped by interconnected systems, relationships, and experiences that unfold over time. Recognizing these relationships encourages us to move beyond assigning blame to individuals and toward understanding how opportunity, support, public policy, community conditions, environmental circumstances, and personal experiences together shape vulnerability and resilience. By seeing these connections, we gain a deeper understanding not only of housing insecurity but also of the shared responsibility for creating communities where more people have the opportunity to find safety, stability, and hope.
+]]></Markdown>
+</Hidden>
+
+</Vertical>

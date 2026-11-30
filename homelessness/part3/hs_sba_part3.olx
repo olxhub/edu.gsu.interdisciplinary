@@ -1,0 +1,56 @@
+<!--
+---
+description: "Homelessness SBA, Part 3 (Comm360 internship): the team studies the interpretive panel of another exhibit, Threads of Change, then the student drafts and writes the interpretive panel for At the Shore."
+category: homelessness
+index: 83
+lang: en-Latn-US
+authors:
+  - Omer Ari
+  - Ben Pierce
+  - Lia Haddadian
+  - Piotr Mitros
+license: AGPL
+---
+-->
+
+<!--
+  Homelessness SBA, Part 3 (slides 312-349 of "Homelessness SBA Storyboard_2
+  (v Nov 17 2026).pptx"). Same layout as Parts 1 and 2
+  (../part1/hs_sba_part1.olx, ../part2/hs_sba_part2.olx):
+
+    Discussion   the scripted conversation (hs_dialogue_part3.chatpeg) on the
+                 left; the activity pane (UseHistory hs3_main) on the right,
+                 driven by target embeds that leave labelled buttons in the
+                 transcript.
+    Team         the Comm360 team directory.
+
+  Every screen and question is in hs_activities_part3.olx; the student's
+  Part 3 work for the My work page is in hs_my_work_part3.olx. The cast
+  (characters.cast, images/) and the film and concept-map images are copies
+  of Part 2's, so this folder is self-contained.
+
+  Namespace `homelessness`, shared with Parts 1 and 2 (Part 3 ids hs3_*, so
+  no collisions).
+-->
+
+<Tabs id="hs_sba_part3" title="Homelessness SBA, Part 3 — The Interpretive Panel" launchable="true">
+
+  <Vertical id="hs3_tab_main" title="Discussion">
+    <SplitPanel id="hs3_split" sizes="40, 60">
+      <StartPane>
+        <Chat id="hs3_chat"
+              src="hs_dialogue_part3.chatpeg"
+              cast="characters.cast"
+              height="560px" />
+      </StartPane>
+      <EndPane>
+        <UseHistory id="hs3_main" initial="hs3_welcome" />
+      </EndPane>
+    </SplitPanel>
+  </Vertical>
+
+  <Vertical id="hs3_tab_team" title="Team">
+    <TeamDirectory id="hs3_team_tab_directory" cast="characters.cast" title="Comm360 Team" />
+  </Vertical>
+
+</Tabs>

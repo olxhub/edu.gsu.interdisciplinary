@@ -1,0 +1,341 @@
+title: "Homelessness SBA — Part 3: The Interpretive Panel"
+authors: 'Omer Ari, Ben Pierce, Lia Haddadian, and Piotr Mitros'
+description: 'Part 3 of a three-part interdisciplinary-reasoning SBA. The Comm360 intern team (Ty, Peggy, Lacy, with supervisor Lianne Park) studies how an interpretive panel works, using the Threads of Change exhibit as an exemplar: what visitors see, the relationships and meanings the exhibit communicates, and the larger understanding it leaves. The student drafts and checks a sentence for each part of the At the Shore panel, then writes the complete 250–300 word panel.'
+~~~~
+
+Welcome to Part 3 [id=hs3_welcome_sec]
+--------------------------------------
+
+Instructor: Welcome to Part 3 Module of the **Interdisciplinary Research Process (IRP) Scenario-based Activity**.
+
+  Part 3 should take around 1 to 2 hours, and you can break it up over several days if you'd like. It is due December 6, 2026.
+
+  In this module, you’ll apply what you’ve learned in class about interdisciplinary research process. The module contains everything you need to complete the project.
+
+  There are instructions on the screen to help you navigate and give your answers. There are also a few links embedded in the text. You can use them for additional information, but that’s optional.
+
+  Remember that I will be seeing these results, so please take it seriously and do your best work. I think you'll enjoy it.
+
+  Click the Continue button to start.
+
+The Interpretive Panel [id=hs3_intro]
+-------------------------------------
+
+Lianne: We've come a long way.
+
+  In Parts 1 and 2, we identified the study findings, created a symbolic film, and wrote a poem to communicate relationships among those findings.
+
+  However, visitors to our exhibit will not know the thinking behind our exhibit unless we help them.
+
+Ty: The interpretive panel.
+
+Peggy: Visitors will see the exhibit, but they won't know about all of the decisions, research, and planning that shaped it.
+
+Lianne: Exactly.
+
+  Museums and exhibits often include interpretive panels that help visitors understand what they are seeing and why it matters.
+
+  Before we write the panel for *At the Shore*, let's visit another gallery in our special exhibition **Interwoven: Community, Society, and Nature** and see how an interpretive panel helps visitors understand an exhibit.
+
+Lacy: So we'll study another exhibit before writing our own?
+
+Lianne: Yes.
+
+  As you visit this gallery, notice how the interpretive panel helps visitors move from simply seeing the exhibit to understanding the ideas it communicates.
+
+Studying an Exemplar: Threads of Change [id=hs3_threads]
+--------------------------------------------------------
+
+::hs3_threads_screen [display=target:hs3_main label="Threads of Change"]
+
+Lianne: Let's visit **Threads of Change** from Gallery 3.
+
+  Before we read the interpretive panel, take a close look at *Threads of Change*. What do you notice about the exhibit itself?
+
+::hs3_notice_q
+
+--- wait @hs3_notice.value ---
+
+Ty: I notice that some threads are tightly woven while others are beginning to fray.
+
+Peggy: It looks like every thread affects the others.
+
+Lacy: It feels like the exhibit is showing that the strength of the whole depends on the connections among its parts.
+
+::hs3_threads_panel [display=target:hs3_main label="Threads of Change: interpretive panel"]
+
+Lianne: Now let's read the interpretive panel. As you read, look for something important:
+
+  **What does the panel help you understand that you could not get just by looking at the exhibit?**
+
+::hs3_adds_q
+
+--- wait @hs3_adds.value.length > 0 ---
+
+Ty: I noticed the panel didn't try to explain every detail.
+
+Peggy: It helped me understand the larger ideas the exhibit was designed to communicate.
+
+Lacy: And it connected different parts of the exhibit into one larger understanding.
+
+Lianne: Exactly. That's what a strong interpretive panel does.
+
+  Also, the panel uses clear, accessible language. It explains complex ideas for visitors who may know nothing about the research behind the exhibit. Our panel for *At the Shore* should do the same.
+
+What Visitors See [id=hs3_see]
+------------------------------
+
+Lianne: Museum exhibit interpretive panels are a genre of their own because they are written for a specific purpose. A strong panel typically helps visitors understand three things:
+
+  - **What are visitors seeing?**
+  - **What relationships and meanings does the exhibit communicate?**
+  - **What larger understanding should visitors leave with?**
+
+  Let's see how *Threads of Change* does this.
+
+  **First, highlight the text that describes what visitors are seeing in the exhibit.**
+
+::hs3_see_hl_screen [display=target:hs3_main label="What visitors see"]
+
+--- wait @hs3_see_hl.value.length > 0 ---
+
+::hs3_see_hl_why_q
+
+--- wait @hs3_see_hl_why.value ---
+
+::hs3_see_team [display=target:hs3_main label="Ty's highlights"]
+
+Ty: I highlighted the opening description because it tells us what we would actually see—the woven textile, the individual threads, the frayed strands, and the gaps.
+
+Lianne: Exactly. Notice that these descriptions appear primarily in the **first paragraph**. The panel begins by helping visitors notice the important features of the exhibit before explaining what those features mean.
+
+  When we write our panel for *At the Shore*, we’ll begin the same way—**first describe what visitors see, then move into interpretation.**
+
+::hs3_exhibit [display=target:hs3_main label="At the Shore"]
+
+Peggy: Let’s apply this to our **At the Shore**. I went ahead and put together some sentences for our exhibit’s opening. Which one would work the best?
+
+::hs3_see_choice_q
+
+--- wait @hs3_see_choice.value ---
+
+Lianne: You chose the following sentence.
+
+::hs3_see_choice_why_q
+
+--- wait @hs3_see_choice_why.value ---
+
+Lianne: This sentence works best because it begins with **what visitors can actually see**. The other options offer important interpretations, but those belong later in the panel.
+
+  **Some ships rest safely behind sturdy harbor walls, while another ship remains exposed near the shoreline.**
+
+  Now try it yourself. Write **another sentence** that could be used in the opening of *At the Shore*’s interpretive panel.
+
+::hs3_see_write_q
+
+--- wait @hs3_see_write.value ---
+
+::hs3_see_check_q
+
+--- wait @hs3_see_check.value && (@hs3_see_check.value !== 'Not yet. I need to revise it so it describes what visitors can see without interpreting it. Here is the revised version:' || @hs3_see_revised.value) ---
+
+Relationships and Meanings [id=hs3_rel]
+---------------------------------------
+
+Lianne: Now let's move beyond what we can see. Highlight the text that explains relationships or meanings represented by those elements.
+
+::hs3_rel_hl_screen [display=target:hs3_main label="Relationships and meanings"]
+
+--- wait @hs3_rel_hl.value.length > 0 ---
+
+::hs3_rel_hl_why_q
+
+--- wait @hs3_rel_hl_why.value ---
+
+::hs3_rel_team [display=target:hs3_main label="Peggy's highlights"]
+
+Peggy: I highlighted the second paragraph because it moves from description to interpretation. The threads aren't just threads anymore—they represent people, communities, institutions, and environments that affect one another.
+
+Lianne: Exactly. This part explains the **relationships and meanings** the exhibit communicates—how systems are connected and how changes in one part can affect others.
+
+  When we write our panel for *At the Shore*, our second paragraph should do the same thing: **explain how the study findings are connected and what those relationships reveal about housing insecurity.**
+
+::hs3_exhibit [display=target:hs3_main label="At the Shore"]
+
+Peggy: I put together a few sentences we could use in the next part of our *At the Shore* interpretive panel. Remember, this part should help visitors understand the **relationships and meanings communicated by the exhibit**.
+
+  **Which sentence would work best?**
+
+::hs3_rel_choice_q
+
+--- wait @hs3_rel_choice.value ---
+
+Lianne: You chose the following sentence.
+
+::hs3_rel_choice_why_q
+
+--- wait @hs3_rel_choice_why.value ---
+
+Lianne: Exactly. This sentence does more than describe the storm and ship. It explains **what those symbols represent and how the pressures they represent are related**. That's the work this part of an interpretive panel should do.
+
+  **The storms and weakening ship show how social, economic, environmental, and personal pressures can interact and accumulate over time, increasing the risk of housing insecurity.**
+
+  Now try it yourself. Write one sentence for this part of the *At the Shore* panel that explains the meaning of two or more elements of the exhibit and the relationship they communicate about housing insecurity.
+
+::hs3_rel_write_q
+
+--- wait @hs3_rel_write.value ---
+
+::hs3_rel_check_q
+
+--- wait @hs3_rel_check.value && (@hs3_rel_check.value !== 'Not yet. I need to revise it so the relationship or meaning is clearer.' || @hs3_rel_revised.value) ---
+
+Larger Understanding [id=hs3_larger]
+------------------------------------
+
+Lianne: Great. Let’s return to our exemplar for analysis of the final part of the panel. We’ve seen what visitors are looking at and what the elements of the exhibit mean. Now let’s look at the larger understanding the exhibit leaves with visitors.
+
+  Highlight the passages that develop a broader understanding and encourage visitors to think beyond the exhibit itself.
+
+::hs3_larger_hl_screen [display=target:hs3_main label="Larger understanding"]
+
+--- wait @hs3_larger_hl.value.length > 0 ---
+
+::hs3_larger_hl_why_q
+
+--- wait @hs3_larger_hl_why.value ---
+
+::hs3_larger_team [display=target:hs3_main label="Lacy's highlights"]
+
+Lacy: I highlighted these sections because they go beyond the exhibit itself. These sections ask visitors to think about what the connections reveal about larger systems and the world around them.
+
+Lianne: Exactly. This part leaves visitors with a larger understanding to carry beyond the exhibit.
+
+::hs3_exhibit [display=target:hs3_main label="At the Shore"]
+
+Peggy: As for our exhibit **At the Shore**, I came up with a few possibilities.
+
+  **Which sentence would work best in the final part of our interpretive panel?**
+
+::hs3_larger_choice_q
+
+--- wait @hs3_larger_choice.value ---
+
+Lianne: You chose the following sentence.
+
+::hs3_larger_choice_why_q
+
+--- wait @hs3_larger_choice_why.value ---
+
+Lianne: Exactly. This sentence steps back from individual symbols and relationships to communicate the **larger understanding** the exhibit leaves with visitors. It brings the ideas together into a takeaway about housing insecurity that extends beyond any one study or discipline.
+
+  **Housing insecurity is not simply the result of one cause or individual circumstance; it develops through interconnected systems, conditions, and experiences that can increase vulnerability or strengthen stability over time.**
+
+  Now try it yourself. Write **one sentence** that could appear in the final part of the *At the Shore* panel. Your sentence should communicate a larger understanding or takeaway about housing insecurity that visitors can carry with them after leaving the exhibit.
+
+::hs3_larger_write_q
+
+--- wait @hs3_larger_write.value ---
+
+::hs3_larger_check_q
+
+--- wait @hs3_larger_check.value && (@hs3_larger_check.value !== 'Not yet. I need to revise it so the larger takeaway is clearer.' || @hs3_larger_revised.value) ---
+
+Lianne: Nice work. You’ve now written a sentence for each of the three major parts of the interpretive panel for our *At the Shore* exhibit. We’ll save these sentences and bring them back when you write your complete panel for *At the Shore*.
+
+::hs3_sentences
+
+Writing the Interpretive Panel [id=hs3_write]
+---------------------------------------------
+
+::hs3_exhibit [display=target:hs3_main label="At the Shore"]
+
+Lianne: Now it is time to write the interpretive panel for our exhibit *At the Shore*.
+
+  Imagine that our exhibit, *At the Shore*, has just been installed in the **Interwoven** gallery.
+
+  Visitors have watched the film and read the poem, but they still need help understanding the exhibit's larger meaning.
+
+  Your job is to write the interpretive panel that will accompany the display.
+
+  Just as the panel for *Threads of Change* helped visitors understand that exhibit, your panel should help visitors understand yours.
+
+Ty: I’d want to know what the different parts of the exhibit represent.
+
+Peggy: And how those ideas connect.
+
+Lacy: And what the exhibit helps us understand about housing insecurity.
+
+Lianne: Exactly.
+
+::hs3_organizer [display=target:hs3_main label="Planning organizer"]
+
+Lianne: This planning organizer can help you connect the exhibit's symbols and design elements to the interdisciplinary relationships and larger understanding they communicate.
+
+::hs3_review [display=target:hs3_main label="Our exhibit"]
+
+Lianne: You should also review the exhibit one more time. The concept map helped us identify relationships among the study findings. We then communicated those relationships through the film and poem.
+
+  Now our interpretive panel has one final job: **help visitors understand what those relationships reveal about housing insecurity.**
+
+  As you look across our work, think about:
+
+  - What important relationships appear across the exhibit?
+  - What do those relationships help us understand about housing insecurity?
+
+::hs3_checklist [display=target:hs3_main label="Checklist"]
+
+Lianne: Use this checklist to review your work.
+
+::hs3_rubric [display=target:hs3_main label="Selection rubric"]
+
+Lianne: One last thing before you begin. Since each of you will write an interpretive panel, the exhibit committee will need to decide which panel best represents *At the Shore* and should accompany the final exhibit.
+
+  The committee will use the rubric on the right to make its decision. Take a look at the criteria before you begin writing so you know what the committee will be looking for.
+
+::hs3_write_screen [display=target:hs3_main label="Write the panel"]
+
+Lianne: Write a **250–300 word interpretive panel for *At the Shore*** that follows the progression we identified:
+
+  **What visitors see → Relationships and meanings → Larger understanding**
+
+  Use the exhibit, poem, concept map, and planning organizer as resources as you write.
+
+  We've already started your panel. On the right, you'll find sentences from the work we did together. Some are sentences the team selected, and some are sentences you wrote. **Use these as starting points. You may keep, revise, expand, or reorganize them as you develop your complete panel.**
+
+--- wait @hs3_panel.value ---
+
+Wrap-Up: End of Part 3 [id=hs3_wrapup]
+--------------------------------------
+
+Anne: Thank you all for your thoughtful work. You brought together different perspectives to help us understand housing insecurity in a deeper way. I look forward to seeing which panel the committee selects for *At the Shore*.
+
+Lianne: You’ve done excellent work. You examined disciplinary insights, found connections among them, and integrated them into a larger understanding. That’s what interdisciplinary work is all about.
+
+Ty: I learned how much more we can understand when we connect insights instead of looking at each study separately.
+
+Peggy: This project was personal for me. My family experienced housing insecurity for a short time, and this helped me see how many different circumstances can come together to shape someone’s experience.
+
+Lacy: And I learned that we can communicate those connections in different ways—the map, film, poem, and now our interpretive panel.
+
+Lianne: Exactly. Thank you for being such a thoughtful team. I hope you’ll carry this way of thinking with you as you take on other complex problems.
+
+End-of-SBA Survey [id=hs3_survey_sec]
+-------------------------------------
+
+::hs3_survey [display=target:hs3_main label="End-of-SBA survey"]
+
+Instructor: Before you finish, please take about 10 minutes to complete the survey on the right about your experience with the SBA.
+
+  Questions 1–17 ask you to choose a rating. Questions 18–20 are optional, but your answers are very helpful.
+
+--- wait countFilled([@hs3_survey_u1.value, @hs3_survey_u2.value, @hs3_survey_u3.value, @hs3_survey_u4.value, @hs3_survey_u5.value, @hs3_survey_u6.value, @hs3_survey_c1.value, @hs3_survey_c2.value, @hs3_survey_c3.value, @hs3_survey_p1.value, @hs3_survey_p2.value, @hs3_survey_p3.value, @hs3_survey_p4.value, @hs3_survey_p5.value, @hs3_survey_p6.value, @hs3_survey_p7.value, @hs3_survey_p8.value]) === 17 ---
+
+Instructor: Thank you for completing the survey. This concludes Part 3 and the SBA. Everything you wrote is on the **My work** page in the course menu, where you can also save it as a PDF.
+
+--- pause ---
+
+// In the course, open My work (hs_my_work.olx). Outside the course (the
+// /part3 review route) there is no hs_course on the page and this only
+// records the selection.
+hs_course.selectedChild <- homelessness/hs_my_work

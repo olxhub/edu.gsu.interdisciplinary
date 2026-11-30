@@ -13,8 +13,7 @@ license: AGPL
 ---
 -->
 
-<!-- Parts live in their own folders: part1/ and part2/ now; part3/ is
-     added when it arrives. -->
+<!-- Parts live in their own folders: part1/, part2/ and part3/. -->
 
 <Course id="hs_course" title="Homelessness SBA" launchable="course">
   <Use ref="hs_sba_part1" />
@@ -29,11 +28,15 @@ license: AGPL
        recompute the index (the last entry of the parsed body). -->
   <Use ref="hs_sba_part2" when="@hs_chat.value >= 585" />
 
-  <!-- Part 3 is not here yet. When it arrives (part3/), add it HIDDEN the
-       same way, e.g. <Use ref="<Part 3's top block id>" when="false" />. -->
+  <!-- Part 3 appears once the student has finished Part 2: when Part 2's
+       chat (hs2_chat, part2/hs_dialogue_part2.chatpeg) has reached its final
+       line, index 352 ("Here is our finalized movie with the poem."), the
+       same rule as Part 2's above. If Part 2's script ever changes length,
+       recompute the index (the last Line of the parsed body). -->
+  <Use ref="hs_sba_part3" when="@hs2_chat.value >= 352" />
 
-  <!-- Everything the student has entered, both parts, on one printable
-       page (hs_my_work.olx). The end of Part 2's chat selects it. -->
+  <!-- Everything the student has entered, all three parts, on one printable
+       page (hs_my_work.olx). The ends of Part 2's and Part 3's chats select it. -->
   <Use ref="hs_my_work" />
 
   <!-- Same block the consent gate shows; same state. Here so a student can
